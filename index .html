@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+           
+            display: grid;
+                 
+            border: 1px solid black;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 50px 500px 50px;
+            color: #4C1D95;
+            
+            
+        }
+        .itmes1{
+            background-color:aqua;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            font-size: 25px;
+            font-weight: bold;
+               border: 5px solid #374151;
+
+        }
+        .itmes2{
+            background-color:palevioletred;
+            font-size: 25px;
+            font-weight: bold;
+        }
+     
+        .itmes3{
+            background: rgb(16, 16, 80);
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .itmes4{
+            background-color: yellow;
+             grid-column-start: 1;
+            grid-column-end: 3;
+            font-size: 25px;
+            font-weight: bold;
+                border: 5px solid #374151;
+          
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="itmes1">Navbar</div>
+        <div class="itmes2">Hero Seaction</div>
+        <div class="itmes3">Body</div>
+        <div class="itmes4">Footer</div>
+    </div>
+</body>
+</html>
